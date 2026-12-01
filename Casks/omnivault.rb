@@ -1,10 +1,10 @@
 cask "omnivault" do
-  version "2.1.7"
-  sha256 "6c2472a23dd54ec2e81111f9caefb3619c4914c74720d4aa7efa717eff3498d5"
+  version "2.1.8"
+  sha256 "614345d2c9ce970ad390de4c0aec1a5c21752cd400553325b1c1b45458fa59b0"
 
   url "https://github.com/NightKnight24/OmniVault/releases/download/v#{version}/OmniVault-v#{version}-macOS-arm64.zip"
   name "OmniVault"
-  desc "150+-system ROM finder, TheGamesDB metadata organizer, cloud & sequential download manager"
+  desc "Native macOS retro gaming preservation hub and ROM download manager"
   homepage "https://github.com/NightKnight24/OmniVault"
 
   livecheck do

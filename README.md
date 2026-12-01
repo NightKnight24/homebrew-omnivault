@@ -20,9 +20,13 @@ brew upgrade --cask omnivault
 
 ## Uninstalling
 
+To remove the application and all local OmniVault settings, catalog database, caches, and saved state:
+
 ```bash
-brew uninstall --cask omnivault
+brew uninstall --cask omnivault --zap
 ```
+
+(Omit `--zap` if you want to keep `~/Library/Application Support/OmniVault`, caches, and preferences.)
 
 ## License
 
