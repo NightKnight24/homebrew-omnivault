@@ -1,6 +1,6 @@
 cask "omnivault" do
-  version "2.2.3"
-  sha256 "d6522c967a4b883d0b7cc5988fc38991e767a2e6085bd81f793f3acf1243f0d2"
+  version "2.2.4"
+  sha256 "465a368f9592df49854a8556c8d0d23a47de8a08db28e2f5c5b3741aadbefe31"
 
   url "https://github.com/NightKnight24/OmniVault/releases/download/v#{version}/OmniVault-v#{version}-macOS-arm64.zip"
   name "OmniVault"
